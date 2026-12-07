@@ -1,0 +1,12 @@
+{
+  "name": "Soluciones en tu Negocio · POS portátil",
+  "short_name": "POS STN",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F6F9",
+  "theme_color": "#17324D",
+  "icons": [{ "src": "./icono.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Soluciones en tu Negocio · POS portátil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#17324D" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="POS STN" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icono.png" />
+    <link rel="apple-touch-icon" href="./icono.png" />
+    <!--
+      La misma política que la app de escritorio (index.html) más `connect-src`
+      para hablar SOLO con las funciones de Supabase. Sin llaves en la página:
+      el permiso es el boleto que da la función `login`.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; font-src 'self' data:; connect-src 'self' https://*.supabase.co; frame-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <script type="module" crossorigin src="./assets/web-BHB4YW0m.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/web-BRLPwoXL.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
